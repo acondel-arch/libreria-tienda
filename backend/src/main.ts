@@ -10,9 +10,12 @@ async function bootstrap() {
 
   const app = await NestFactory.create(AppModule);
 
-  // Permitir la conexión con React
+  // Permitir conexiones locales y desde Render
   app.enableCors({
-    origin: 'http://localhost:5173',
+    origin: [
+      'http://localhost:5173',
+      'https://libreria-tienda.onrender.com',
+    ],
     methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
     allowedHeaders: ['Content-Type', 'Authorization'],
   });
@@ -47,15 +50,14 @@ async function bootstrap() {
     },
   });
 
-  await app.listen(3000);
+  // Puerto local y de producción
+  const port = Number(process.env.PORT || 3000);
 
-  console.log(
-    'Backend: http://localhost:3000'
-  );
+  await app.listen(port, '0.0.0.0');
 
-  console.log(
-    'Swagger: http://localhost:3000/api'
-  );
+  console.log(`Backend ejecutándose en el puerto ${port}`);
+
+  console.log(`Swagger disponible en /api`);
 }
 
 bootstrap();
