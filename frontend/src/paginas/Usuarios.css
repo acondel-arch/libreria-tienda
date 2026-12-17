@@ -1,0 +1,300 @@
+
+.usuarios-modulo {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.usuarios-resumen {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.usuarios-tarjeta,
+.usuarios-panel {
+  background: white;
+  border: 1px solid #e5e9e4;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.usuarios-tarjeta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.usuarios-tarjeta span {
+  font-size: 13px;
+  color: #718479;
+}
+
+.usuarios-tarjeta strong {
+  font-size: 28px;
+  color: #183d30;
+}
+
+.usuarios-tarjeta small {
+  color: #95a39a;
+}
+
+.usuarios-encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.usuarios-encabezado h2 {
+  color: #183d30;
+  font-size: 19px;
+  margin-bottom: 6px;
+}
+
+.usuarios-encabezado p {
+  font-size: 13px;
+  color: #8b998e;
+}
+
+.usuarios-boton {
+  background: #214f3b;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.usuarios-boton:hover {
+  background: #173d2d;
+}
+
+.usuarios-formulario {
+  padding: 22px;
+  background: #f8faf7;
+  border: 1px solid #e4eae3;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+.usuarios-formulario h3 {
+  color: #183d30;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.usuarios-campos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.usuarios-campos label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #344b3c;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.usuarios-modulo input,
+.usuarios-modulo select {
+  padding: 12px;
+  border: 1px solid #dce5de;
+  border-radius: 8px;
+  font: inherit;
+  background: white;
+  width: 100%;
+  min-width: 0;
+  outline-color: #28674d;
+}
+
+.usuarios-acciones-form {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.usuarios-cancelar {
+  background: white;
+  border: 1px solid #dce5de;
+  border-radius: 8px;
+  padding: 12px 20px;
+  cursor: pointer;
+}
+
+.usuarios-buscador {
+  margin-bottom: 20px;
+}
+
+.usuarios-buscador input {
+  max-width: 350px;
+}
+
+.usuarios-tabla-scroll {
+  overflow-x: auto;
+}
+
+.usuarios-tabla {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  text-align: left;
+}
+
+.usuarios-tabla th {
+  padding: 14px;
+  background: #f4f7f3;
+  color: #536b59;
+}
+
+.usuarios-tabla td {
+  padding: 14px;
+  border-bottom: 1px solid #edf0eb;
+}
+
+.usuarios-rol,
+.usuarios-estado {
+  display: inline-block;
+  padding: 7px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.usuarios-rol.admin {
+  background: #e9e6fa;
+  color: #6853a4;
+}
+
+.usuarios-rol.vendedor {
+  background: #e7f0fa;
+  color: #396da4;
+}
+
+.usuarios-estado {
+  border: none;
+  cursor: pointer;
+}
+
+.usuarios-estado.activo {
+  background: #e5f5e9;
+  color: #27804c;
+}
+
+.usuarios-estado.inactivo {
+  background: #fde9e6;
+  color: #ba4334;
+}
+
+.usuarios-acciones {
+  display: flex;
+  gap: 8px;
+}
+
+.usuarios-editar,
+.usuarios-eliminar {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.usuarios-editar {
+  background: #e8f3eb;
+  color: #235c40;
+}
+
+.usuarios-eliminar {
+  background: #fdeae7;
+  color: #b83f30;
+}
+
+.usuarios-vacio {
+  text-align: center;
+  padding: 30px !important;
+  color: #8c998e;
+}
+
+@media (max-width: 800px) {
+  .usuarios-resumen,
+  .usuarios-campos {
+    grid-template-columns: 1fr;
+  }
+
+  .usuarios-encabezado {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .usuarios-buscador input {
+    max-width: none;
+  }
+
+  .usuarios-tabla {
+    min-width: 750px;
+  }
+}
+
+/* USUARIOS RESPONSIVE */
+
+.usuarios-modulo,
+.usuarios-panel,
+.usuarios-tarjeta {
+  min-width: 0;
+}
+
+@media (max-width: 900px) {
+
+  .usuarios-campos {
+    grid-template-columns: 1fr;
+  }
+
+  .usuarios-tabla-scroll {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .usuarios-panel,
+  .usuarios-tarjeta {
+    padding: 15px;
+  }
+
+  .usuarios-formulario {
+    padding: 12px;
+  }
+
+  .usuarios-resumen {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .usuarios-acciones-form {
+    flex-direction: column;
+  }
+
+  .usuarios-boton,
+  .usuarios-cancelar {
+    width: 100%;
+    min-height: 44px;
+  }
+
+  .usuarios-acciones {
+    flex-wrap: wrap;
+  }
+
+  .usuarios-buscador input {
+    width: 100%;
+    max-width: none;
+  }
+
+}

@@ -1,0 +1,363 @@
+
+.ventas-modulo {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.ventas-resumen {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.ventas-tarjeta,
+.ventas-panel {
+  background: white;
+  border: 1px solid #e5e9e4;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.ventas-tarjeta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ventas-tarjeta span {
+  font-size: 13px;
+  color: #74847a;
+}
+
+.ventas-tarjeta strong {
+  font-size: 25px;
+  color: #183d30;
+}
+
+.ventas-tarjeta small {
+  color: #97a39b;
+}
+
+.ventas-encabezado {
+  margin-bottom: 24px;
+}
+
+.ventas-encabezado h2 {
+  font-size: 18px;
+  color: #183d30;
+  margin-bottom: 6px;
+}
+
+.ventas-encabezado p {
+  font-size: 13px;
+  color: #8b998e;
+}
+
+.ventas-panel h3 {
+  margin: 24px 0 16px;
+  font-size: 15px;
+  color: #183d30;
+}
+
+.ventas-campos,
+.ventas-agregar {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  align-items: end;
+}
+
+.ventas-agregar {
+  grid-template-columns: 2fr 1fr auto;
+}
+
+.ventas-modulo label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #344b3c;
+}
+
+.ventas-modulo input,
+.ventas-modulo select {
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #dce5de;
+  border-radius: 8px;
+  background: white;
+  font: inherit;
+  outline-color: #2b6b4f;
+}
+
+.ventas-boton {
+  background: #214f3b;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.ventas-boton:hover {
+  background: #173d2d;
+}
+
+.ventas-tabla-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.ventas-tabla {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  text-align: left;
+}
+
+.ventas-tabla th {
+  padding: 14px;
+  background: #f4f7f3;
+  color: #536b59;
+}
+
+.ventas-tabla td {
+  padding: 14px;
+  border-bottom: 1px solid #edf0eb;
+}
+
+.ventas-vacio {
+  text-align: center;
+  color: #8c998e;
+  padding: 30px !important;
+}
+
+.ventas-eliminar {
+  background: #fdeae7;
+  color: #b83f30;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+.ventas-ver {
+  background: #e8f3eb;
+  color: #235c40;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+.ventas-total {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 24px;
+  padding: 22px 0;
+  color: #183d30;
+}
+
+.ventas-total strong {
+  font-size: 25px;
+}
+
+.ventas-botones-final {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.ventas-cancelar {
+  padding: 12px 20px;
+  border: 1px solid #dce5de;
+  background: white;
+  border-radius: 8px;
+}
+
+.ventas-modulo button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.ventas-modal-fondo {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  z-index: 100;
+}
+
+.ventas-modal {
+  width: 100%;
+  max-width: 650px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: white;
+  border-radius: 14px;
+  padding: 28px;
+}
+
+.ventas-modal h2 {
+  margin-bottom: 20px;
+}
+
+.ventas-modal p {
+  margin-bottom: 12px;
+}
+
+@media (max-width: 800px) {
+  .ventas-resumen,
+  .ventas-campos,
+  .ventas-agregar {
+    grid-template-columns: 1fr;
+  }
+
+  .ventas-tarjeta,
+  .ventas-panel {
+    padding: 16px;
+  }
+
+  .ventas-tabla {
+    min-width: 550px;
+  }
+
+    /* Indicador de fortaleza de contraseña */
+
+  .password-indicador {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 8px;
+  }
+
+  .password-barra {
+    width: 100%;
+    height: 7px;
+    background: #e5e7eb;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  .password-nivel {
+    height: 100%;
+    border-radius: 10px;
+    transition: width 0.3s, background 0.3s;
+  }
+
+  .password-nivel.debil {
+    width: 33.33%;
+    background: #dc2626;
+  }
+
+  .password-nivel.intermedia {
+    width: 66.66%;
+    background: #eab308;
+  }
+
+  .password-nivel.fuerte {
+    width: 100%;
+    background: #16a34a;
+  }
+
+  .password-texto {
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  .password-texto.debil {
+    color: #dc2626;
+  }
+
+  .password-texto.intermedia {
+    color: #a16207;
+  }
+
+  .password-texto.fuerte {
+    color: #16a34a;
+  }
+
+  .password-indicador small {
+    color: #64748b;
+    font-size: 11px;
+    line-height: 1.5;
+  }
+}
+
+/* VENTAS RESPONSIVE */
+
+.ventas-modulo,
+.ventas-panel,
+.ventas-tarjeta,
+.ventas-modal {
+  min-width: 0;
+}
+
+.ventas-tarjeta strong {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 900px) {
+
+  .ventas-resumen {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ventas-campos,
+  .ventas-agregar {
+    grid-template-columns: 1fr;
+  }
+
+  .ventas-tabla-scroll {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .ventas-resumen {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .ventas-panel,
+  .ventas-tarjeta {
+    padding: 15px;
+  }
+
+  .ventas-botones-final {
+    flex-direction: column;
+  }
+
+  .ventas-boton,
+  .ventas-cancelar {
+    width: 100%;
+    min-height: 44px;
+  }
+
+  .ventas-total {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .ventas-modal-fondo {
+    padding: 10px;
+  }
+
+  .ventas-modal {
+    padding: 16px;
+    max-height: 90dvh;
+  }
+
+  .ventas-modal h2 {
+    font-size: 20px;
+  }
+
+}

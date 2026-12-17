@@ -1,0 +1,324 @@
+.login-page {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+  box-sizing: border-box;
+  background: linear-gradient(
+    135deg,
+    #142e29,
+    #285b4b,
+    #407961
+  );
+  font-family: Arial, sans-serif;
+}
+
+.login-panel {
+  width: 100%;
+  max-width: 440px;
+  padding: 35px;
+  box-sizing: border-box;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px #00000030;
+}
+
+.login-logo {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  background: #285b4b;
+  color: white;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.login-panel h1 {
+  text-align: center;
+  color: #203b31;
+  font-size: 27px;
+  margin: 0 0 8px;
+}
+
+.login-subtitle {
+  text-align: center;
+  color: #718078;
+  font-size: 14px;
+  margin-bottom: 28px;
+}
+
+.login-form h2 {
+  color: #203b31;
+  font-size: 21px;
+  margin-bottom: 8px;
+}
+
+.login-form > p {
+  color: #718078;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.login-field {
+  margin-bottom: 20px;
+}
+
+.login-field label {
+  display: block;
+  color: #34443c;
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.login-field input {
+  width: 100%;
+  padding: 13px;
+  box-sizing: border-box;
+  border: 1px solid #d5ded8;
+  border-radius: 9px;
+  background: #f8faf9;
+  color: #203b31;
+  font-size: 14px;
+  outline: none;
+}
+
+.login-field input:focus {
+  border-color: #407961;
+  box-shadow: 0 0 0 3px #40796120;
+}
+
+.login-password {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.login-password input {
+  padding-right: 85px;
+}
+
+.login-show {
+  position: absolute;
+  right: 8px;
+  background: transparent;
+  border: none;
+  color: #285b4b;
+  font-size: 12px;
+  cursor: pointer;
+  padding: 8px;
+}
+
+.login-submit {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 9px;
+  background: #285b4b;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.login-submit:hover {
+  background: #1d4639;
+}
+
+.login-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.login-error {
+  background: #fff0f0;
+  color: #b42318;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 13px;
+}
+
+.login-footer {
+  text-align: center;
+  color: #89958e;
+  font-size: 12px;
+  margin-top: 28px;
+}
+
+@media (max-width: 480px) {
+  .login-panel {
+    padding: 24px;
+  }
+}
+
+.login-captcha {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin: 15px 0 20px;
+}
+
+.login-link {
+  display: block;
+  width: 100%;
+  margin-top: 18px;
+  padding: 8px;
+  background: transparent;
+  border: none;
+  color: #285b4b;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+}
+
+.login-link:hover {
+  text-decoration: underline;
+}
+
+.login-success {
+  background: #e8f5e9;
+  color: #166534;
+  border: 1px solid #bbdfc1;
+  border-radius: 8px;
+  padding: 14px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* LOGIN RESPONSIVE */
+
+.login-page {
+  min-height: 100dvh;
+}
+
+.login-password input {
+  min-width: 0;
+}
+
+.login-captcha {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.login-captcha > div {
+  flex-shrink: 0;
+}
+
+/* Indicador de fortaleza de contraseña */
+
+.password-indicador {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.password-barra {
+  width: 100%;
+  height: 7px;
+  background: #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.password-nivel {
+  height: 100%;
+  border-radius: 10px;
+  transition: width 0.3s, background 0.3s;
+}
+
+.password-nivel.debil {
+  width: 33.33%;
+  background: #dc2626;
+}
+
+.password-nivel.intermedia {
+  width: 66.66%;
+  background: #eab308;
+}
+
+.password-nivel.fuerte {
+  width: 100%;
+  background: #16a34a;
+}
+
+.password-texto {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.password-texto.debil {
+  color: #dc2626;
+}
+
+.password-texto.intermedia {
+  color: #a16207;
+}
+
+.password-texto.fuerte {
+  color: #16a34a;
+}
+
+.password-indicador small {
+  color: #64748b;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+@media (max-width: 480px) {
+
+  .login-page {
+    padding: 12px;
+  }
+
+  .login-panel {
+    padding: 20px;
+    border-radius: 15px;
+  }
+
+  .login-panel h1 {
+    font-size: 23px;
+  }
+
+  .login-field input {
+    font-size: 16px;
+  }
+
+  .login-logo {
+    width: 55px;
+    height: 55px;
+    font-size: 27px;
+  }
+
+  .login-submit,
+  .login-link {
+    min-height: 44px;
+  }
+
+}
+
+@media (max-width: 380px) {
+
+  .login-page {
+    padding: 6px;
+  }
+
+  .login-panel {
+    padding: 10px;
+  }
+
+  .login-captcha {
+    justify-content: flex-start;
+  }
+
+}
